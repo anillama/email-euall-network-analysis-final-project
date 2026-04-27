@@ -1,0 +1,12 @@
+# Requirements for email-EuAll Network Analysis
+# Generated from Google Colab (Python 3.12)
+# Install with: pip install -r requirements.txt
+
+networkx==3.6.1
+numpy==2.0.2
+pandas==2.2.2
+matplotlib==3.10.0
+scipy==1.15.3
+scikit-learn==1.6.1
+node2vec==0.4.6
+gensim==4.3.3
